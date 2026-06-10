@@ -16,9 +16,6 @@
 | GitHub | Code Hosting |
 | Markdown | Documentation |
 
-## 🔗 Useful Link
-
-https://github.com
 
 ## 😊 Thank You
 Happy Learning!
